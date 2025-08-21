@@ -29,6 +29,7 @@ const RequestHeaders = enum {
     @"User-Agent",
 };
 
+// Files available to be served must be embedded here
 const static_files = std.StaticStringMap([]const u8).initComptime(.{
     .{ "index.html", @embedFile("static/index.html") },
 });
